@@ -22,7 +22,7 @@ The activities cover different Python concepts, including functions, modules, li
 ## Set 2 - Advanced Python
 - [P5: Student Information File System](set2/p5/) - A menu-driven Python program that uses file handling to add, display, search, and update student records. Student information is permanently saved in a text file.
 - [P6: Recursion Toolkit](set2/p6/) - A menu-driven Python program that uses recursive functions to calculate factorials, generate Fibonacci numbers, compute the sum of numbers, and search for a target value in a list.
-- P7: Student Management System with Classes
+- [P7: Student Management System with Classes](set2/p7/) - A Python program that demonstrates object-oriented programming using Student, Subject, and Section classes, including encapsulation, grade validation, and student information updates.
 - P8: Inheritance and Polymorphism
 
 
@@ -163,6 +163,35 @@ It also uses exception handling and input validation to prevent invalid inputs a
 - Sum of Numbers: 0 to 500
 - Recursive Search: Maximum of 500 items
 
+### P7 - Student Management System with Classes
+
+1. Make sure Python is installed.
+2. Open a terminal in the repository's root folder.
+3. Run the following command:
+
+```powershell
+py set2/p7/p7_classes.py
+```
+
+4. Observe the original section, subject, and student information.
+5. Observe the successful update of the first student's name and grade.
+6. Observe how the program rejects invalid, negative, and non-numeric grades.
+7. View the updated section information.
+
+The program demonstrates object-oriented programming using three related classes:
+
+- `Student` - Stores and manages student information and grades.
+- `Subject` - Stores and displays subject information.
+- `Section` - Groups student objects and associates them with a subject object.
+
+The Student class uses a private grade attribute with getter and setter methods to demonstrate encapsulation.
+
+The program validates grades from 0 to 100 and prevents invalid grades from changing the existing valid grade.
+
+It also demonstrates how updating a Student object reflects the changes when displaying information through the Section object.
+
+The program uses predefined sample records to demonstrate the required OOP concepts.
+
 ## Screenshots
 
 ### P1 - Student Grade Calculator
@@ -278,3 +307,21 @@ It also uses exception handling and input validation to prevent invalid inputs a
 **Input Validation**
 
 ![P6 Input Validation](set2/p6/screenshots/p6_input_validation.png)
+
+### P7 - Student Management System with Classes
+
+**Original Section and Student Information**
+
+![P7 Original Information](set2/p7/screenshots/p7_original_information.png)
+
+**Successful Student Information Update**
+
+![P7 Student Update](set2/p7/screenshots/p7_student_update.png)
+
+**Grade Validation and Encapsulation**
+
+![P7 Grade Validation](set2/p7/screenshots/p7_grade_validation.png)
+
+**Updated Section and Student Information**
+
+![P7 Updated Information](set2/p7/screenshots/p7_updated_information.png)

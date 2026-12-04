@@ -54,55 +54,111 @@ class Student:
 
         return False
 
+# Class representing an academic subject
+class Subject:
+
+    # Initialize subject attributes
+    def __init__(self, subject_code, subject_name):
+        self.subject_code = subject_code
+        self.subject_name = subject_name
+
+    # Method to display subject information
+    def display_info(self):
+        print("Subject Code:", self.subject_code)
+        print("Subject Name:", self.subject_name)
+
+# Class representing a section
+class Section:
+
+    # Initialize section attributes
+    def __init__(self, section_name, subject):
+        self.section_name = section_name
+        self.subject = subject
+        self.students = []
+
+    # Method to add a student to the section
+    def add_student(self, student):
+        self.students.append(student)
+
+    # Method to display section and student information
+    def display_students(self):
+        print("Section:", self.section_name)
+
+        self.subject.display_info()
+
+        print("Total Students:", len(self.students))
+
+        print("\n===== STUDENT LIST =====")
+
+        if not self.students:
+            print("No students in this section.")
+            return
+
+        for student in self.students:
+            student.display_info()
+            print()
+
 # Main program
 print("Programmer: Joseph Ramos Molina Jr.")
 print("Section: IV-BSIT B")
 print("\n===== STUDENT MANAGEMENT SYSTEM WITH CLASSES =====")
 
-# Create student objects
+# Create a subject object
+subject1 = Subject("ELEC 4", "Python Programming")
+
+# Create a section object
+section1 = Section("IV-BSIT B", subject1)
+
+# Create three student objects
 student1 = Student("01", "Juan Cruz", 90.00)
 student2 = Student("02", "Maria Santos", 85.50)
 student3 = Student("03", "Pedro Reyes", 92.00)
 
-# Display original student information
-print("\n===== ORIGINAL STUDENT INFORMATION =====")
+# Add student objects to the section
+section1.add_student(student1)
+section1.add_student(student2)
+section1.add_student(student3)
 
-student1.display_info()
-print()
+# Display original section and student information
+print("\n===== ORIGINAL SECTION INFORMATION =====")
 
-student2.display_info()
-print()
-
-student3.display_info()
+section1.display_students()
 
 # Update the first student
 print("\n===== UPDATE STUDENT INFORMATION =====")
 
+print("Previous Name:", student1.name)
+print(f"Previous Grade: {student1.get_grade():.2f}")
+
 student1.update_info("Juan Miguel Cruz", 95.00)
 
-student1.display_info()
+print("Updated Name:", student1.name)
+print(f"Updated Grade: {student1.get_grade():.2f}")
 
-# Test an invalid grade update
-print("\n===== INVALID GRADE UPDATE =====")
+# Test invalid grade above 100
+print("\n===== INVALID GRADE TEST =====")
 
-student1.update_info("Juan Cruz", 150)
+print("Attempted Grade: 150")
+student1.set_grade(150)
+print(f"Current Grade: {student1.get_grade():.2f}")
 
-student1.display_info()
+# Test negative grade
+print("\n===== NEGATIVE GRADE TEST =====")
 
-# Test an invalid name
-print("\n===== INVALID NAME UPDATE =====")
+print("Attempted Grade: -10")
+student1.set_grade(-10)
+print(f"Current Grade: {student1.get_grade():.2f}")
 
-student1.update_info("", 98)
+# Test non-numeric grade
+print("\n===== NON-NUMERIC GRADE TEST =====")
 
-student1.display_info()
+print("Attempted Grade: abc")
+student1.set_grade("abc")
+print(f"Current Grade: {student1.get_grade():.2f}")
 
-# Display all student objects
-print("\n===== FINAL STUDENT INFORMATION =====")
+# Display final section and student information
+print("\n===== UPDATED SECTION INFORMATION =====")
 
-student1.display_info()
-print()
+section1.display_students()
 
-student2.display_info()
-print()
-
-student3.display_info()
+print("===== END OF PROGRAM =====")
