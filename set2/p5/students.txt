@@ -1,0 +1,6 @@
+01|Aes Sedai|BSCS - III - C|87.00
+02|Joana Mae|BSSW - I - A|90.00
+03|Belen Fernandez|BSBA - I - A|90.00
+04|Emay Quimson|BSBA - II - E|92.75
+05|Donna Capua|BSBiology|79.50
+06|Marian Rivera|BSTM - III - A|88.50
