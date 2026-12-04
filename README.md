@@ -23,7 +23,7 @@ The activities cover different Python concepts, including functions, modules, li
 - [P5: Student Information File System](set2/p5/) - A menu-driven Python program that uses file handling to add, display, search, and update student records. Student information is permanently saved in a text file.
 - [P6: Recursion Toolkit](set2/p6/) - A menu-driven Python program that uses recursive functions to calculate factorials, generate Fibonacci numbers, compute the sum of numbers, and search for a target value in a list.
 - [P7: Student Management System with Classes](set2/p7/) - A Python program that demonstrates object-oriented programming using Student, Subject, and Section classes, including encapsulation, grade validation, and student information updates.
-- P8: Inheritance and Polymorphism
+- [P8: Inheritance and Polymorphism](set2/p8/) - A Python program that demonstrates inheritance, method overriding, and polymorphism using a Person parent class and Student and Teacher child classes.
 
 
 ## How to Run the Programs
@@ -192,6 +192,32 @@ It also demonstrates how updating a Student object reflects the changes when dis
 
 The program uses predefined sample records to demonstrate the required OOP concepts.
 
+### P8 - Inheritance and Polymorphism
+
+1. Make sure Python is installed.
+2. Open a terminal in the repository's root folder.
+3. Run the following command:
+
+```powershell
+py set2/p8/p8_inheritance.py
+```
+
+4. Observe the introduction of the Person object.
+5. Observe the introduction of the Student object, including its course and section.
+6. Observe the introduction of the Teacher object, including the subject being taught.
+
+The program demonstrates inheritance and polymorphism using three related classes:
+
+- `Person` - The parent class containing common attributes such as name and age and an introduce() method.
+- `Student` - A child class that inherits from Person and adds course and section attributes.
+- `Teacher` - A child class that inherits from Person and adds a subject attribute.
+
+Both child classes use super().__init__() to initialize their inherited attributes and override the introduce() method to provide their own introductions.
+
+Polymorphism is demonstrated by storing objects of different classes in one list and calling the same introduce() method through a loop.
+
+The source code also contains a five-sentence explanation of how inheritance and polymorphism are demonstrated in the program.
+
 ## Screenshots
 
 ### P1 - Student Grade Calculator
@@ -325,3 +351,9 @@ The program uses predefined sample records to demonstrate the required OOP conce
 **Updated Section and Student Information**
 
 ![P7 Updated Information](set2/p7/screenshots/p7_updated_information.png)
+
+### P8 - Inheritance and Polymorphism
+
+**Inheritance and Polymorphism Demonstration**
+
+![P8 Polymorphism](set2/p8/screenshots/p8_polymorphism.png)

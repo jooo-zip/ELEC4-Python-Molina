@@ -53,26 +53,31 @@ print("Programmer: Joseph Ramos Molina Jr.")
 print("Section: IV-BSIT B")
 print("\n===== INHERITANCE AND POLYMORPHISM =====")
 
-# Create a Person object
+# Create objects from different classes
 person1 = Person("Juan Cruz", 21)
-
-# Create a Student object
 student1 = Student("Maria Santos", 21, "BSIT", "IV-BSIT B")
-
-# Create a Teacher object
 teacher1 = Teacher("Alex Reyes", 35, "Python Programming")
 
-# Display the Person introduction
-print("\n===== PERSON INTRODUCTION =====")
+# Store different objects in one list
+people = [person1, student1, teacher1]
 
-person1.introduce()
+# Demonstrate polymorphism
+print("\n===== POLYMORPHISM DEMONSTRATION =====")
 
-# Display the Student introduction
-print("\n===== STUDENT INTRODUCTION =====")
+for person in people:
+    print(f"\n===== {type(person).__name__.upper()} INTRODUCTION =====")
+    person.introduce()
 
-student1.introduce()
+print("\n===== END OF PROGRAM =====")
 
-# Display the Teacher introduction
-print("\n===== TEACHER INTRODUCTION =====")
 
-teacher1.introduce()
+# Explanation:
+# This program demonstrates inheritance because the Student and Teacher
+# classes inherit common attributes and methods from the Person class.
+# Both child classes use super().__init__() to initialize their name and age.
+# Each child class overrides the introduce() method to display its own
+# specific information.
+# Polymorphism is demonstrated by placing different objects in one list
+# and calling the same introduce() method using a loop.
+# Although the same method is called, each object produces a different
+# introduction based on its class.
